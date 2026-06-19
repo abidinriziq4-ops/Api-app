@@ -1,0 +1,15 @@
+{
+  "app": "Islamic App",
+  "sholat": {
+    "subuh": "04:30",
+    "dzuhur": "12:00",
+    "ashar": "15:15",
+    "maghrib": "18:00",
+    "isya": "19:15"
+  },
+  "dzikir": [
+    "Subhanallah",
+    "Alhamdulillah",
+    "Allahu Akbar"
+  ]
+}
